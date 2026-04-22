@@ -1,0 +1,1 @@
+# detect_encoded_powershell.kql
